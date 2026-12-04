@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luckyraj Singh Chundawat</title>
+<meta name="description" content="Luckyraj Singh Chundawat, IIT Delhi. LLM systems, backends and algorithms; coastal CFD research.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, exact, a builder who also measures waves. IDEA: a coastal survey cross-section: the same care for structure in reefs and in code.
+   PICTURE: layered ocean waves rolling over a seabed with a reef, contour lines, labelled like a survey drawing.
+   COLOUR/TYPE: deep ocean #0b3d5c dominant, sea aqua #3fb8af support, coral #ff6b4a accent; Archivo + Inter.
+   LAYOUT: full-bleed ocean hero, then white bands: featured project, projects grid, research, wins, skills, contact. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1418);--ink:light-dark(#0f1b22,#e6eef1);--mute:light-dark(#4f616b,#9fb2ba);--plane:light-dark(#eef4f6,#152128);--line:light-dark(#d7e2e6,#243540);--sea:#0b3d5c;--aqua:#3fb8af;--coral:#ff6b4a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,18px)}
+.wrap{max-width:1180px;margin:0 auto}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--sea);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(5vw,18px);max-width:none}
+nav .me{font-family:Archivo;font-weight:800;text-decoration:none;white-space:nowrap}
+nav .links{display:flex;gap:4px 18px;flex-wrap:wrap;justify-content:flex-end;font-size:15px}
+nav .links a{text-decoration:none;opacity:.85;padding:6px 0}
+nav .links a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:600px){nav .links a.opt{display:none}}
+</style>
+<nav aria-label="Main"><div class="wrap">
+  <a class="me" href="#top">Luckyraj</a>
+  <div class="links"><a href="#work">Work</a><a class="opt" href="#research">Research</a><a class="opt" href="#skills">Skills</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<style>
+.hero{background:var(--sea);color:#fff;padding:0;position:relative;overflow:hidden}
+.hero .inner{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:end;max-width:1180px;margin:0 auto;padding:clamp(36px,6vw,80px) max(5vw,18px) 0}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:800;letter-spacing:-.01em}
+.hero .role{font-size:clamp(18px,2.2vw,22px);margin:18px 0 0;max-width:30ch;color:#d9eef0}
+.hero .role b{color:#fff}
+.hero .meta{margin:14px 0 0;color:#a9cdd6;font-size:15px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 clamp(30px,5vw,64px)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;font-weight:600;text-decoration:none;border:2px solid #fff}
+.btn.pri{background:var(--coral);border-color:var(--coral);color:#1a0e0a}
+.btn.pri:hover{filter:brightness(1.05)}
+.btn:not(.pri):hover{background:#fff;color:var(--sea)}
+.sea{position:relative;min-height:340px;align-self:stretch}
+.sea svg{position:absolute;inset:0;width:100%;height:100%}
+.w1{animation:drift 9s ease-in-out infinite alternate}.w2{animation:drift 12s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translateX(-40px)}}
+.cap{position:absolute;right:max(5vw,18px);bottom:10px;font-size:12px;color:#a9cdd6}
+@media(max-width:760px){.hero .inner{grid-template-columns:minmax(0,1fr)}.sea{min-height:230px;margin:0 calc(-1*max(5vw,18px))}}
+</style>
+<header class="hero" id="top">
+  <div class="inner">
+    <div>
+      <h1>Luckyraj Singh Chundawat</h1>
+      <p class="role">I build <b>LLM systems, backends and fast algorithms</b>, and research how waves move over reefs.</p>
+      <p class="meta">B.Tech, IIT Delhi (2024–2028) · Codeforces 1441 · New Delhi</p>
+      <div class="cta">
+        <a class="btn pri" href="#work">See my work</a>
+        <a class="btn" href="https://github.com/lucky934-raj" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/luckyrajsinghchundawat/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="sea" aria-hidden="true">
+      <svg viewBox="0 0 600 360" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14567d"/><stop offset="1" stop-color="#0b3d5c"/></linearGradient>
+          <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d9b8"/><stop offset="1" stop-color="#c9b48b"/></linearGradient>
+          <linearGradient id="reef" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a6e"/><stop offset="1" stop-color="#e04f33"/></linearGradient>
+        </defs>
+        <rect x="0" y="120" width="600" height="240" fill="url(#water)"/>
+        <g class="w2" opacity=".55"><path d="M-60 132 C 20 110, 80 110, 160 132 S 300 154, 380 132 S 520 110, 600 132 S 700 154, 760 132 L 760 170 L -60 170 Z" fill="#3fb8af"/></g>
+        <g class="w1"><path d="M-60 118 C 30 92, 100 92, 190 118 S 350 144, 440 118 S 600 92, 690 118 L 690 140 C 600 116, 530 116, 440 140 S 280 164, 190 140 S 30 116, -60 140 Z" fill="#e8f7f6" opacity=".9"/></g>
+        <g fill="none" stroke="#7fc8d3" stroke-width="1" opacity=".35">
+          <path d="M0 200 C 150 190, 300 205, 600 195"/><path d="M0 235 C 150 225, 300 240, 600 228"/><path d="M0 270 C 150 262, 300 274, 600 262"/>
+        </g>
+        <path d="M0 330 C 90 318, 170 300, 250 296 L 330 296 C 400 300, 470 312, 600 300 L 600 360 L 0 360 Z" fill="url(#sand)"/>
+        <path d="M262 297 L 290 262 L 330 262 L 352 297 Z" fill="url(#reef)"/>
+        <path d="M290 262 L 330 262 L 334 268 L 294 268 Z" fill="#fff" opacity=".35"/>
+        <g font-family="Inter,sans-serif" font-size="12" fill="#d9eef0">
+          <line x1="470" y1="105" x2="470" y2="80" stroke="#d9eef0" stroke-width="1"/><text x="476" y="78">wave</text>
+          <line x1="352" y1="262" x2="395" y2="232" stroke="#d9eef0" stroke-width="1"/><text x="400" y="230">reef</text>
+          <line x1="120" y1="318" x2="120" y2="292" stroke="#0b3d5c" stroke-width="1"/><text x="126" y="290" fill="#0b3d5c">seabed</text>
+        </g>
+      </svg>
+      <span class="cap">Illustration of my SURA work: waves over a reef</span>
+    </div>
+  </div>
+</header>
+
+<style>
+.sec-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;margin-bottom:28px}
+.sec-h h2{font-size:clamp(30px,4vw,44px)}
+.sec-h p{margin:0;color:var(--mute);max-width:56ch}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--coral);margin-bottom:10px}
+.feat h3{font-size:clamp(26px,3vw,34px)}
+.feat p{color:var(--mute);margin:12px 0}
+.feat ul{margin:14px 0;padding-left:20px}
+.feat li{margin:6px 0}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.stack span{font-size:13px;padding:4px 10px;background:var(--plane);border:1px solid var(--line)}
+.shot{border:1px solid var(--line);box-shadow:12px 12px 0 var(--aqua);background:#1a1a19}
+.shot img{display:block;width:100%;height:auto}
+.feat .btn{border-color:var(--ink);color:var(--ink)}
+.feat .btn:hover{background:var(--ink);color:var(--bg)}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <div class="sec-h"><h2>Featured project</h2><p>The thing I'm building right now.</p></div>
+  <div class="feat">
+    <div>
+      <span class="tag">Dec 2026 · Open source</span>
+      <h3>Internship Radar</h3>
+      <p>An AI internship finder for college students. It reads listings with an LLM, checks branch, dates and pay, and ranks what fits, explaining every match.</p>
+      <ul>
+        <li>LLM extraction into a fixed JSON schema; values not found in the listing text are discarded, so invented pay or branch rules never get stored.</li>
+        <li>Semantic search with SentenceTransformers and PostgreSQL/pgvector, plus eligibility-aware ranking.</li>
+        <li>Tool-calling agent that answers only from search results; FastAPI backend in Docker, 57 unit tests with CI.</li>
+      </ul>
+      <div class="stack"><span>Python</span><span>FastAPI</span><span>PostgreSQL + pgvector</span><span>Ollama (Llama 3.2)</span><span>Docker</span></div>
+      <a class="btn" href="https://github.com/lucky934-raj/internship-radar" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+    <figure class="shot" style="margin:0"><img src="assets/internship-radar.png" alt="Internship Radar showing ranked internship matches for a Civil engineering student, with checks for branch, dates, pay and remote" width="2296" height="1622" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<style>
+.alt{background:var(--plane)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column}
+.card .when{font-size:13px;color:var(--mute)}
+.card h3{font-size:21px;margin:6px 0 4px}
+.card .tech{font-size:14px;color:var(--aqua);font-weight:600}
+.card ul{margin:12px 0 0;padding-left:18px;font-size:15px}
+.card li{margin:5px 0}
+.card .k{font-weight:600}
+</style>
+<section class="band alt" id="projects"><div class="wrap">
+  <div class="sec-h"><h2>More projects</h2><p>AI systems, backends, and the data structures underneath them. Code on <a href="https://github.com/lucky934-raj" target="_blank" rel="noopener">GitHub</a>.</p></div>
+  <div class="grid">
+    <article class="card"><span class="when">Dec 2025</span><h3>Context-Aware Document Q&amp;A (RAG)</h3><span class="tech">Python · LangChain · FAISS · ChromaDB · Ollama</span>
+      <ul><li>Retrieval pipeline over <span class="k">1,000+</span> technical documents with SentenceTransformers embeddings.</li><li><span class="k">94% retrieval precision</span> against ground-truth labels at <span class="k">under 250 ms</span>, using top-k reranking.</li><li>Llama 3 via Ollama generates answers grounded in the retrieved passages.</li></ul></article>
+    <article class="card"><span class="when">Jul 2026</span><h3>Debate Learning Platform</h3><span class="tech">JavaScript · Node.js · Express · MongoDB · Sarvam AI</span>
+      <ul><li>REST API for learning modules, quizzes and progress tracking, backed by MongoDB.</li><li>Sarvam AI speech API scores users' debate speech and returns feedback.</li><li>JavaScript frontend on top of the API.</li></ul></article>
+    <article class="card"><span class="when">Apr 2026</span><h3>Social Graph Analytics Engine</h3><span class="tech">C++ · STL · Graph algorithms</span>
+      <ul><li>Graph engine on adjacency lists and hash maps with <span class="k">O(1)</span> average user lookup.</li><li>Jaccard-similarity friend recommendations and bidirectional BFS for shortest paths.</li><li>DSU for connectivity and Dijkstra for weighted shortest paths.</li></ul></article>
+    <article class="card"><span class="when">Mar 2026</span><h3>Real-Time Matchmaking &amp; Leaderboard</h3><span class="tech">C++ · STL</span>
+      <ul><li>Live leaderboard on a red-black tree: <span class="k">O(log N)</span> updates, inserts and rank queries.</li><li>Elo-based matchmaking with ordered-set nearest-neighbour search.</li><li>Adaptive rating windows cut wait time while keeping matches balanced.</li></ul></article>
+    <article class="card"><span class="when">Jun 2026</span><h3>Group Expense Settlement</h3><span class="tech">C++ · Greedy algorithms</span>
+      <ul><li>Settles a group's shared expenses by optimising who pays whom.</li><li><span class="k">O(N log N)</span> settlement with a greedy dual priority queue; hash maps give O(1) updates.</li></ul></article>
+  </div>
+</div></section>
+
+<style>
+.res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px)}
+@media(max-width:760px){.res{grid-template-columns:minmax(0,1fr)}}
+.res h3{font-size:24px}
+.res .who{color:var(--mute);margin:8px 0 0}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 18px}
+.nums div{border-top:3px solid var(--aqua);padding-top:10px}
+.nums b{display:block;font-family:Archivo;font-size:clamp(26px,3.4vw,36px);line-height:1}
+.nums span{font-size:14px;color:var(--mute)}
+</style>
+<section class="band" id="research"><div class="wrap">
+  <div class="sec-h"><h2>Research</h2></div>
+  <div class="res">
+    <div>
+      <h3>Surf-enhancing reefs at Varkala Beach</h3>
+      <p class="who">Summer Undergraduate Research Award (SURA), IIT Delhi · May–Jul 2026<br>Advisor: Prof. S. K. Sinha · ₹50,000 research grant</p>
+    </div>
+    <div>
+      <div class="nums">
+        <div><b>1 GB+</b><span>bathymetry and coastal data processed in QGIS</span></div>
+        <div><b>30+</b><span>CFD cases run in OpenFOAM</span></div>
+        <div><b>20+</b><span>coastal engineering studies reviewed</span></div>
+      </div>
+      <p>I process seabed and coastal data to find candidate reef sites, then simulate how waves transform and break over different reef shapes, turning the literature into practical reef design recommendations.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.wins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.win{padding:20px;background:var(--bg);border:1px solid var(--line)}
+.win b{display:block;font-family:Archivo;font-size:22px;margin-bottom:4px}
+.win span{color:var(--mute);font-size:15px}
+</style>
+<section class="band alt" id="wins"><div class="wrap">
+  <div class="sec-h"><h2>Achievements</h2></div>
+  <div class="wins">
+    <div class="win"><b>Codeforces 1441</b><span>Peak rating, 450+ problems solved</span></div>
+    <div class="win"><b>Top 5 nationally</b><span>Corning Future Innovator Program 2025, with a physics-informed neural network (PINN)</span></div>
+    <div class="win"><b>Elected representative</b><span>SPIC MACAY, voted in by 400+ residents (2025–26)</span></div>
+    <div class="win"><b>Letters of recommendation</b><span>For SURA research and MTL100</span></div>
+  </div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:0;border-top:1px solid var(--line)}
+.skills dt,.skills dd{margin:0;padding:14px 0;border-bottom:1px solid var(--line)}
+.skills dt{font-weight:600}
+@media(max-width:600px){.skills{grid-template-columns:minmax(0,1fr)}.skills dt{border-bottom:0;padding-bottom:2px}.skills dd{padding-top:0}}
+</style>
+<section class="band" id="skills"><div class="wrap">
+  <div class="sec-h"><h2>Skills</h2></div>
+  <dl class="skills">
+    <dt>Languages</dt><dd>Python, C++, JavaScript, SQL, Java, C</dd>
+    <dt>AI &amp; LLMs</dt><dd>LLM agents and tool calling, RAG, LangChain, Ollama (Llama 3), SentenceTransformers, FAISS, ChromaDB</dd>
+    <dt>Backend &amp; data</dt><dd>FastAPI, REST APIs, Node.js, Express, PostgreSQL (pgvector), MongoDB, Pandas, NumPy, scikit-learn</dd>
+    <dt>Tools</dt><dd>Git, GitHub Actions, Docker, LaTeX, QGIS, OpenFOAM</dd>
+    <dt>Coursework</dt><dd>Data Structures &amp; Algorithms, Introduction to Computer Science</dd>
+  </dl>
+</div></section>
+
+<style>
+.contact{background:var(--sea);color:#fff}
+.contact h2{font-size:clamp(32px,4.6vw,52px);max-width:16ch}
+.contact p{color:#cfe6ea;max-width:52ch}
+.contact .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.mail{font-size:clamp(17px,2.2vw,22px);font-weight:600;color:#fff;overflow-wrap:anywhere}
+.copy{min-height:46px;padding:0 18px;border:2px solid #fff;background:transparent;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.copy:hover{background:#fff;color:var(--sea)}
+footer{font-size:14px;color:#a9cdd6;margin-top:48px}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Looking for a 2027 summer internship.</h2>
+  <p>Open to AI/ML and software engineering roles, remote or on-site. I'm free from 15 May to 16 July 2027, and open to part-time remote work during the semester.</p>
+  <p class="mail">luckyrajsinghchundawat7@gmail.com</p>
+  <div class="row">
+    <a class="btn pri" href="mailto:luckyrajsinghchundawat7@gmail.com">Email me</a>
+    <button class="copy" id="copy" type="button">Copy email</button>
+    <a class="btn" href="https://www.linkedin.com/in/luckyrajsinghchundawat/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/lucky934-raj" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <footer>© 2026 Luckyraj Singh Chundawat</footer>
+</div></section>
+
+<script>
+{
+  const b = document.getElementById("copy");
+  b.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText("luckyrajsinghchundawat7@gmail.com"); b.textContent = "Copied"; }
+    catch (e) { b.textContent = "Select the email above"; }
+    setTimeout(() => { b.textContent = "Copy email"; }, 2000);
+  });
+}
+</script>
+</body>
+</html>
